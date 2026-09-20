@@ -1,0 +1,89 @@
+<RCC>
+    <qresource prefix="/yd">
+        <file>n_img/1.png</file>
+        <file>n_img/2.png</file>
+        <file>n_img/3.png</file>
+        <file>n_img/4.png</file>
+        <file>n_img/5.png</file>
+        <file>n_img/6.png</file>
+        <file>n_img/8.png</file>
+        <file>n_img/7.png</file>
+    </qresource>
+    <qresource prefix="/im">
+        <file>wuq/j.png</file>
+        <file>wuq/mt.png</file>
+        <file>wuq/j1.png</file>
+        <file>wuq/hq.png</file>
+        <file>wuq/lxc.png</file>
+    </qresource>
+    <qresource prefix="/jm">
+        <file>img/jm/bjt.png</file>
+        <file>img/jm/ksjm.png</file>
+        <file>img/jm/ksyx.png</file>
+        <file>img/jm/sj.png</file>
+        <file>img/jm/dl.png</file>
+        <file>img/jm/phb.png</file>
+        <file>img/jm/bi_guan.png</file>
+        <file>img/jm/chong_ru_lun_hui.png</file>
+        <file>img/jm/close_btn.png</file>
+        <file>img/jm/dao_xiao_yun.png</file>
+        <file>img/jm/dialog_bg.png</file>
+        <file>img/jm/exp_bar_bg.png</file>
+        <file>img/jm/exp_bar_fg.png</file>
+        <file>img/jm/fa_xiu.png</file>
+        <file>img/jm/fan_hui_xian_men.png</file>
+        <file>img/jm/fei_sheng_cheng_xian.png</file>
+        <file>img/jm/info_panel.png</file>
+        <file>img/jm/jian_xiu.png</file>
+        <file>img/jm/role_frame.png</file>
+        <file>img/jm/role_frame_selected.png</file>
+        <file>img/jm/ti_xiu.png</file>
+        <file>img/jm/time_panel.png</file>
+        <file>img/jm/tip_label.png</file>
+        <file>img/jm/xuanze_faxiang.png</file>
+        <file>img/jm/zai_du_yi_jie.png</file>
+    </qresource>
+    <qresource prefix="/gw">
+        <file>img/gw/fh.png</file>
+        <file>img/gw/g.png</file>
+        <file>img/gw/hl.png</file>
+        <file>img/gw/l.png</file>
+        <file>img/gw/lp.png</file>
+        <file>img/gw/ql.png</file>
+        <file>img/gw/bly1.png</file>
+    </qresource>
+    <qresource prefix="/music">
+        <file>music/1.flac</file>
+    </qresource>
+    <qresource prefix="/dt">
+        <file>img/dt/c.png</file>
+        <file>img/dt/n.png</file>
+        <file>img/dt/q.png</file>
+        <file>img/dt/ls.png</file>
+    </qresource>
+    <qresource prefix="/tx">
+        <file>n_img/jktx.png</file>
+        <file>fs/tx.png</file>
+        <file>zs/zs.png</file>
+    </qresource>
+    <qresource prefix="/zs">
+        <file>zs/1.png</file>
+        <file>zs/2.png</file>
+        <file>zs/3.png</file>
+        <file>zs/4.png</file>
+        <file>zs/5.png</file>
+        <file>zs/6.png</file>
+        <file>zs/7.png</file>
+        <file>zs/8.png</file>
+    </qresource>
+    <qresource prefix="/fs">
+        <file>fs/1.png</file>
+        <file>fs/2.png</file>
+        <file>fs/3.png</file>
+        <file>fs/4.png</file>
+        <file>fs/5.png</file>
+        <file>fs/6.png</file>
+        <file>fs/7.png</file>
+        <file>fs/8.png</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,12 @@
+release/
+build/
+debug/
+*.o
+*.exe
+*.dll
+*.user
+.DS_Store
+*.stash
+Makefile*
+object_script.*
+
